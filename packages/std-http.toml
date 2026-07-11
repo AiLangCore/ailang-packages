@@ -4,7 +4,11 @@ repo = "https://github.com/AiLangCore/ailang-core-packages.git"
 packageRoot = "packages/std-http"
 license = "MIT"
 types = ["library"]
-defaultVersion = "0.0.1-alpha.9"
+defaultVersion = "0.0.1-alpha.10"
+
+[versions."0.0.1-alpha.10"]
+ref = "main"
+commit = "3382870194fa40d16a57575f7208fc1c681fe021"
 
 [versions."0.0.1-alpha.9"]
 ref = "main"
