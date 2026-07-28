@@ -1,0 +1,16 @@
+schema = "ailang.package.v1"
+name = "std-cli"
+repo = "https://github.com/AiLangCore/ailang-core-packages.git"
+packageRoot = "packages/std-cli"
+license = "MIT"
+types = ["library"]
+description = "Command-line interface framework for AiLang applications"
+defaultVersion = "0.0.1-alpha.2"
+
+[versions."0.0.1-alpha.1"]
+ref = "v0.0.1-alpha.1"
+commit = "4cefe146e6ddabe3951f4fecf82facf36fdbde1a"
+
+[versions."0.0.1-alpha.2"]
+ref = "v0.0.1-alpha.2"
+commit = "fc5df769d636d8408fc4725e80f9268fbb6a53eb"
