@@ -4,7 +4,11 @@ repo = "https://github.com/AiLangCore/AiVM.git"
 packageRoot = "."
 license = "MIT"
 types = ["tool"]
-defaultVersion = "0.0.1-alpha.17"
+defaultVersion = "0.0.1-rc.9"
+
+[versions."0.0.1-rc.9"]
+ref = "v0.0.1-rc.9"
+commit = "03fd2993268efa0a61f6d55cb654c9e80cda00cf"
 
 [versions."0.0.1-alpha.17"]
 ref = "v0.0.1-alpha.17"
