@@ -4,7 +4,11 @@ repo = "https://github.com/AiLangCore/AiVectra.git"
 packageRoot = "."
 license = "MIT"
 types = ["library", "tool", "template"]
-defaultVersion = "0.0.1-beta.15"
+defaultVersion = "0.0.1-beta.16"
+
+[versions."0.0.1-beta.16"]
+ref = "develop"
+commit = "0edef6f6f40a55573e2d9cea69f2a92f01be409c"
 
 [versions."0.0.1-beta.15"]
 ref = "develop"
